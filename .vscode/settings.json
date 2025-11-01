@@ -1,0 +1,14 @@
+{
+    "lldb.displayFormat": "auto",
+    "lldb.showDisassembly": "auto",
+    "lldb.dereferencePointers": true,
+    "lldb.consoleMode": "commands",
+    "files.associations": {
+        "*.gs": "glsl",
+        "signal.h": "c",
+        "stdint.h": "c",
+        "ucontext.h": "c",
+        "_pthread_types.h": "c",
+        "cstdint": "cpp"
+    }
+}
